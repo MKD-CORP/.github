@@ -25,7 +25,7 @@ customer's own infrastructure with full data sovereignty.
 - [YouTube](https://youtube.com/@MKD_Official_co)
 
 ## Contact
-- Email: dev@mkd.kr
+- Email: ai@mkd.kr
 - Location: Busan, South Korea
 
 ##
